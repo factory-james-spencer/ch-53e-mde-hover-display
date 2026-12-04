@@ -1,4 +1,6 @@
 export function displayState(sample, now) {
-  if (!sample) return { status: 'NO DATA', value: null, ageMs: null, canReconnect: false };
-  return { status: 'CURRENT', value: sample.value, ageMs: 0, canReconnect: false };
+  if (!sample) return { status: 'NO DATA', value: null, ageMs: null, canReconnect: true };
+  const ageMs = now - sample.sampledAt;
+  const status = ageMs < 0 ? 'INVALID' : ageMs >= 1000 ? 'STALE' : 'CURRENT';
+  return { status, value: sample.value, ageMs, canReconnect: status !== 'CURRENT' };
 }

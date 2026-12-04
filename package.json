@@ -1,0 +1,11 @@
+{
+  "name": "ch-53e-mde-hover-display",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "test": "node --test \"tests/**/*.test.js\" \"verification/**/*.test.js\"",
+    "verify:requirements": "node scripts/verify-requirements.mjs"
+  }
+}

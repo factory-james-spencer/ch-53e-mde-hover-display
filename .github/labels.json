@@ -1,0 +1,5 @@
+[
+  {"name":"hazard","color":"D72D17","description":"Fictional requirements hazard, not a real fleet report"},
+  {"name":"plan-approved","color":"4F8F41","description":"Presenter has reviewed and approved the proposed plan"},
+  {"name":"demo-generated","color":"998F89","description":"Ephemeral presentation artifact"}
+]
